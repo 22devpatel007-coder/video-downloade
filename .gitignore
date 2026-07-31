@@ -1,0 +1,13 @@
+node_modules/
+dist/
+build/
+.env
+.env.local
+backend/src/downloads/*
+!backend/src/downloads/.gitkeep
+backend/src/temp/*
+!backend/src/temp/.gitkeep
+backend/src/logs/*
+!backend/src/logs/.gitkeep
+.DS_Store
+*.log

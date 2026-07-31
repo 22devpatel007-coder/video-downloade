@@ -1,0 +1,13 @@
+{
+  "name": "mediaflow",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Download videos from YouTube and Instagram by pasting a URL.",
+  "workspaces": ["frontend", "backend"],
+  "scripts": {
+    "dev:frontend": "npm run dev --workspace=frontend",
+    "dev:backend": "npm run dev --workspace=backend",
+    "install:all": "npm install"
+  },
+  "license": "MIT"
+}
