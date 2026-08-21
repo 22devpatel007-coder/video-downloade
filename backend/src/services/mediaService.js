@@ -12,6 +12,7 @@ export async function fetchMediaInfo(url) {
   try {
     raw = await ytDlpWrap.getVideoInfo(url);
   } catch (err) {
+    console.error('RAW YT-DLP ERROR:', err.stderr || err.message);
     const { message, statusCode } = mapYtDlpError(err);
     const error = new Error(message);
     error.statusCode = statusCode;
