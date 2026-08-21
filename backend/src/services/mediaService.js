@@ -10,7 +10,10 @@ export async function fetchMediaInfo(url) {
 
   let raw;
   try {
-    raw = await ytDlpWrap.getVideoInfo(url);
+    raw = await ytDlpWrap.getVideoInfo(url, [
+      '--extractor-args',
+      'youtube:player_client=tv,mweb,web_safari,android_vr;player_skip=webpage,configs'
+    ]);
   } catch (err) {
     console.error('RAW YT-DLP ERROR:', err.stderr || err.message);
     const { message, statusCode } = mapYtDlpError(err);
