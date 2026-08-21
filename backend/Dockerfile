@@ -1,4 +1,4 @@
-FROM node:20-slim
+FROM node:22-slim
 
 # ffmpeg, python3/pip, git (for PO token provider clone), yt-dlp + PO token plugin
 RUN apt-get update && \
