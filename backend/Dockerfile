@@ -3,7 +3,7 @@ FROM node:20-slim
 # ffmpeg, python3/pip, git (for PO token provider clone), yt-dlp + PO token plugin
 RUN apt-get update && \
     apt-get install -y --no-install-recommends ffmpeg python3 python3-pip git curl && \
-    pip3 install --no-cache-dir --break-system-packages yt-dlp bgutil-ytdlp-pot-provider && \
+    pip3 install --no-cache-dir --break-system-packages yt-dlp yt-dlp-get-pot bgutil-ytdlp-pot-provider && \
     apt-get clean && rm -rf /var/lib/apt/lists/*
 
 # PO Token provider server (sidecar, listens on localhost:4416)
