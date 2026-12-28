@@ -13,5 +13,9 @@ export const env = {
   REQUEST_TIMEOUT: Number(process.env.REQUEST_TIMEOUT) || 30000,
   DOWNLOAD_DIR: process.env.DOWNLOAD_DIR || './src/downloads',
   TEMP_DIR: process.env.TEMP_DIR || './src/temp',
-  LOG_DIR: process.env.LOG_DIR || './src/logs'
+  LOG_DIR: process.env.LOG_DIR || './src/logs',
+  YTDLP_COOKIES_PATH: process.env.YTDLP_COOKIES_PATH || '',
+  YTDLP_PROXY: process.env.YTDLP_PROXY || '',
+  YTDLP_PLAYER_CLIENTS: process.env.YTDLP_PLAYER_CLIENTS || '',
+  YTDLP_JS_RUNTIMES: process.env.YTDLP_JS_RUNTIMES || ''
 };
