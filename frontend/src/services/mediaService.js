@@ -15,7 +15,7 @@ export async function downloadMedia(url, formatId) {
   const response = await apiClient.post(
     '/media/download',
     { url, formatId },
-    { responseType: 'blob' }
+    { responseType: 'blob', timeout: 120000 }
   );
   return response.data; // blob for browser download
 }

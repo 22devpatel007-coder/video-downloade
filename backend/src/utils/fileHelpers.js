@@ -12,7 +12,7 @@ export function generateSafeFilename(title, extension) {
 export function safeJoin(baseDir, filename) {
   const resolvedBase = path.resolve(baseDir);
   const resolvedPath = path.resolve(baseDir, filename);
-  if (!resolvedPath.startsWith(resolvedBase)) {
+  if (!resolvedPath.startsWith(resolvedBase + path.sep)) {
     throw new Error('Invalid file path.');
   }
   return resolvedPath;
